@@ -1,0 +1,32 @@
+""" import math as m
+a=-10.4 """
+""" print(m.ceil(a))
+print(m.floor(a))
+print(m.pow(2,3))
+print(m.sqrt(a))
+print(m.fabs(a))#printabsolute value """
+# print(m.pi)
+# b=200
+# print(m.factorial(b))
+""" import random
+# dice=random.randint(1,6)
+# print(dice)
+persons=["swetha","preethi","rohini","chandhini"]
+print("congratulations you got",random.choice(persons)) """
+""" import datetime as d
+c=d.datetime.now()
+a=d.date.today()
+print(c.month)
+print(c.year)
+print(c.date())
+print(a)
+ """
+""" from collections import Counter
+fruits=["apple","apple","banana","orange","apple"]
+print(Counter(fruits))
+strin="hi my name is charan teja"
+x=strin.split(" ")
+print(Counter(x)) """
+import os
+current_path=os.getcwd()
+print(current_path)
